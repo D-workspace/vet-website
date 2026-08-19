@@ -1,0 +1,11 @@
+{
+  "name": "vet-website",
+  "version": "1.0.0",
+  "description": "Vetari - Security Testing, Investigations & Human Risk",
+  "scripts": {
+    "test": "echo \"No tests specified\""
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.14"
+  }
+}
